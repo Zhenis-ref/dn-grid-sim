@@ -1,0 +1,26 @@
+model:
+  A: 6.0
+  k: 10.0
+  Ncrit: 0.35
+  p: 2.0
+  eps: 0.03
+  beta: 0.18
+
+controller:
+  action_count: 7
+  wN: 1.0
+  wD: 0.9
+  wS: 0.5
+  wC: 0.15
+
+sim:
+  dt: 1.0
+  steps: 96
+  seed: 42
+
+system:
+  pnorm: 100.0
+  rnorm: 25.0
+  node_flow_limit: 35.0
+  battery_eta: 0.92
+  battery_soc_init: 0.55
